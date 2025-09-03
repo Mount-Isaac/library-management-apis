@@ -1,0 +1,9 @@
+NODE_PORT=13000
+NODE_ENV=development
+
+DB_NAME=''
+DB_HOST=''
+DB_PORT=''
+DB_PASS=''
+DB_USER=''
+
